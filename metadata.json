@@ -1,0 +1,12 @@
+{
+  "name": "Arborescence Gardening Assistant",
+  "description": "An editorial-style gardening assistant that identifies plants from photos and provides tailored care instructions using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Plant Identification",
+    "Tailored Care Guides",
+    "Health Diagnostics"
+  ]
+}
